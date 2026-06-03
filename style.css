@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #1d2633;
+    line-height: 1.6;
+}
+
+.topo {
+    width: 100%;
+    min-height: 78px;
+    background: #0b1220;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+}
+
+.logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border: 2px solid #38bdf8;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.menu {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    background: #1e293b;
+    padding: 10px 16px;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    background: #38bdf8;
+    color: #0b1220;
+}
+
+.banner {
+    width: 100%;
+    min-height: 78vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 5%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(11,18,32,0.92), rgba(14,116,144,0.75));
+}
+
+.banner-conteudo {
+    position: relative;
+    max-width: 900px;
+}
+
+.banner h1 {
+    font-size: 48px;
+    margin-bottom: 18px;
+}
+
+.banner p {
+    font-size: 22px;
+    margin-bottom: 28px;
+}
+
+.banner-inicio { background-image: url('https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1600&q=80'); }
+.banner-sobre { background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80'); }
+.banner-servicos { background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80'); }
+.banner-portfolio { background-image: url('https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=1600&q=80'); }
+.banner-contato { background-image: url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80'); }
+
+.botao {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0b1220;
+    text-decoration: none;
+    padding: 14px 26px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #ffffff;
+}
+
+.conteudo {
+    max-width: 1200px;
+    margin: 5% auto;
+    padding: 0 5%;
+}
+
+.bloco {
+    background: #ffffff;
+    padding: 34px;
+    border-radius: 14px;
+    margin-bottom: 32px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.bloco h2 {
+    font-size: 30px;
+    margin-bottom: 18px;
+    color: #0f172a;
+}
+
+.bloco p {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.claro {
+    background: #e0f2fe;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    border-top: 5px solid #38bdf8;
+}
+
+.card h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #0f172a;
+}
+
+.card p {
+    font-size: 17px;
+}
+
+.servicos-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.lista {
+    margin-left: 24px;
+    font-size: 18px;
+}
+
+.contato-area {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario label {
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.formulario button {
+    background: #0f172a;
+    color: #ffffff;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background: #0284c7;
+}
+
+.aviso {
+    font-size: 14px !important;
+    margin-top: 12px;
+    color: #475569;
+}
+
+.rodape {
+    width: 100%;
+    background: #0b1220;
+    color: white;
+    padding: 32px 5%;
+}
+
+.rodape-conteudo {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.ucb-logo {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #0b1220;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 24px;
+    border: 5px solid #38bdf8;
+}
+
+@media (max-width: 850px) {
+    .topo {
+        flex-direction: column;
+        padding: 18px 5%;
+        gap: 16px;
+    }
+
+    .menu {
+        justify-content: center;
+    }
+
+    .banner h1 {
+        font-size: 34px;
+    }
+
+    .banner p {
+        font-size: 18px;
+    }
+
+    .cards,
+    .servicos-grid,
+    .contato-area {
+        grid-template-columns: 1fr;
+    }
+}
